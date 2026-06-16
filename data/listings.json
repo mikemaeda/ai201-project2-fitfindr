@@ -1,0 +1,167 @@
+[
+  {
+    "id": "lst_001",
+    "title": "Oversized Vintage Denim Jacket",
+    "description": "A relaxed-fit washed blue denim jacket with a slightly cropped hem. Goes with almost everything and layers well over hoodies.",
+    "category": "outerwear",
+    "style_tags": ["casual", "streetwear", "vintage", "denim", "everyday"],
+    "brand": "Levi's",
+    "color": "washed blue",
+    "sizes": ["XS", "S", "M", "L", "XL"],
+    "price": 58.0
+  },
+  {
+    "id": "lst_002",
+    "title": "Black Slim-Fit Chelsea Boots",
+    "description": "Sleek leather Chelsea boots with elastic side panels and a low block heel. Dress them up or down.",
+    "category": "shoes",
+    "style_tags": ["smart-casual", "minimal", "leather", "going-out", "fall"],
+    "brand": "Dr. Martens",
+    "color": "black",
+    "sizes": ["7", "8", "9", "10", "11", "12"],
+    "price": 145.0
+  },
+  {
+    "id": "lst_003",
+    "title": "Cream Ribbed Knit Sweater",
+    "description": "A cozy oversized ribbed sweater in a soft cream color. Perfect cold-weather layering piece with a relaxed silhouette.",
+    "category": "tops",
+    "style_tags": ["cozy", "minimal", "winter", "neutral", "everyday"],
+    "brand": "Uniqlo",
+    "color": "cream",
+    "sizes": ["XS", "S", "M", "L"],
+    "price": 39.9
+  },
+  {
+    "id": "lst_004",
+    "title": "High-Waisted Wide-Leg Trousers",
+    "description": "Flowy high-waisted trousers with a wide leg and pressed crease. A polished, elevated basic for work or evenings.",
+    "category": "bottoms",
+    "style_tags": ["smart-casual", "elevated", "workwear", "minimal", "tailored"],
+    "brand": "Zara",
+    "color": "charcoal",
+    "sizes": ["XS", "S", "M", "L", "XL"],
+    "price": 49.9
+  },
+  {
+    "id": "lst_005",
+    "title": "Retro Color-Block Running Sneakers",
+    "description": "Chunky retro sneakers in a bold color-block design with a cushioned sole. Add an athletic, playful edge to any fit.",
+    "category": "shoes",
+    "style_tags": ["streetwear", "athleisure", "sporty", "bold", "everyday"],
+    "brand": "New Balance",
+    "color": "grey/orange",
+    "sizes": ["6", "7", "8", "9", "10", "11"],
+    "price": 89.99
+  },
+  {
+    "id": "lst_006",
+    "title": "Floral Midi Slip Dress",
+    "description": "A bias-cut satin slip dress in a small ditsy floral print. Effortlessly romantic for summer dinners or layered over a tee.",
+    "category": "dresses",
+    "style_tags": ["feminine", "summer", "romantic", "going-out", "floral"],
+    "brand": "Reformation",
+    "color": "sage floral",
+    "sizes": ["XS", "S", "M", "L"],
+    "price": 128.0
+  },
+  {
+    "id": "lst_007",
+    "title": "Classic White Cotton Tee",
+    "description": "A heavyweight 100% cotton crewneck tee with a boxy fit. The ultimate wardrobe staple that pairs with anything.",
+    "category": "tops",
+    "style_tags": ["basic", "minimal", "everyday", "neutral", "casual"],
+    "brand": "Everlane",
+    "color": "white",
+    "sizes": ["XS", "S", "M", "L", "XL", "XXL"],
+    "price": 22.0
+  },
+  {
+    "id": "lst_008",
+    "title": "Camel Wool Overcoat",
+    "description": "A tailored single-breasted overcoat in warm camel wool. A timeless statement layer for cold months and dressy occasions.",
+    "category": "outerwear",
+    "style_tags": ["elevated", "winter", "tailored", "classic", "minimal"],
+    "brand": "COS",
+    "color": "camel",
+    "sizes": ["S", "M", "L", "XL"],
+    "price": 210.0
+  },
+  {
+    "id": "lst_009",
+    "title": "Distressed Mom Jeans",
+    "description": "High-rise mom jeans in a light wash with subtle distressing and a tapered ankle. Retro fit with a comfortable stretch.",
+    "category": "bottoms",
+    "style_tags": ["casual", "vintage", "denim", "everyday", "streetwear"],
+    "brand": "Madewell",
+    "color": "light wash",
+    "sizes": ["24", "25", "26", "27", "28", "29", "30", "31"],
+    "price": 78.0
+  },
+  {
+    "id": "lst_010",
+    "title": "Pleated Tennis Skirt",
+    "description": "A playful high-waisted pleated mini skirt with built-in shorts. Sporty-preppy staple great for layering with knits.",
+    "category": "bottoms",
+    "style_tags": ["preppy", "sporty", "feminine", "summer", "casual"],
+    "brand": "Aritzia",
+    "color": "navy",
+    "sizes": ["XS", "S", "M", "L"],
+    "price": 45.0
+  },
+  {
+    "id": "lst_011",
+    "title": "Oversized Graphic Hoodie",
+    "description": "A heavyweight fleece hoodie with a faded vintage graphic on the back. Roomy, soft, and built for everyday comfort.",
+    "category": "tops",
+    "style_tags": ["streetwear", "casual", "cozy", "everyday", "bold"],
+    "brand": "Champion",
+    "color": "faded black",
+    "sizes": ["S", "M", "L", "XL", "XXL"],
+    "price": 54.0
+  },
+  {
+    "id": "lst_012",
+    "title": "Strappy Block-Heel Sandals",
+    "description": "Minimal strappy sandals with a comfortable mid block heel in a nude tone. Elongate the leg and finish off dressy looks.",
+    "category": "shoes",
+    "style_tags": ["going-out", "feminine", "summer", "elevated", "minimal"],
+    "brand": "Steve Madden",
+    "color": "nude",
+    "sizes": ["6", "7", "8", "9", "10"],
+    "price": 69.0
+  },
+  {
+    "id": "lst_013",
+    "title": "Linen Button-Up Shirt",
+    "description": "A breezy relaxed-fit linen shirt in a soft sky blue. Lightweight and breathable, ideal for warm-weather smart-casual looks.",
+    "category": "tops",
+    "style_tags": ["smart-casual", "summer", "minimal", "breathable", "elevated"],
+    "brand": "J.Crew",
+    "color": "sky blue",
+    "sizes": ["XS", "S", "M", "L", "XL"],
+    "price": 64.5
+  },
+  {
+    "id": "lst_014",
+    "title": "Cargo Utility Pants",
+    "description": "Relaxed straight-leg cargo pants with oversized flap pockets in a washed olive. A rugged streetwear-leaning staple.",
+    "category": "bottoms",
+    "style_tags": ["streetwear", "utility", "casual", "everyday", "bold"],
+    "brand": "Carhartt",
+    "color": "olive",
+    "sizes": ["S", "M", "L", "XL"],
+    "price": 72.0
+  },
+  {
+    "id": "lst_015",
+    "title": "Gold Layered Chain Necklace",
+    "description": "A delicate set of mixed-length gold-plated chains designed for effortless layering. Adds a polished finishing touch to any outfit.",
+    "category": "accessories",
+    "style_tags": ["minimal", "elevated", "everyday", "feminine", "going-out"],
+    "brand": "Mejuri",
+    "color": "gold",
+    "sizes": ["OS"],
+    "price": 98.0
+  }
+]

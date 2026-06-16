@@ -1,0 +1,35 @@
+{
+  "description": "Schema for a single wardrobe item the user already owns. A wardrobe is a JSON array of objects in this shape. FitFindr uses the existing wardrobe to suggest how a newly found listing can be styled.",
+  "item_schema": {
+    "type": "object",
+    "properties": {
+      "name": {
+        "type": "string",
+        "description": "Short human-readable name of the item (e.g. 'White cotton tee')."
+      },
+      "category": {
+        "type": "string",
+        "description": "Broad category of the piece.",
+        "enum": ["tops", "bottoms", "outerwear", "shoes", "dresses", "accessories"]
+      },
+      "color": {
+        "type": "string",
+        "description": "Primary color of the item."
+      },
+      "style_tags": {
+        "type": "array",
+        "items": { "type": "string" },
+        "description": "Descriptive style keywords such as 'casual', 'minimal', 'streetwear'."
+      }
+    },
+    "required": ["name", "category"]
+  },
+  "example_wardrobe": [
+    { "name": "White cotton crewneck tee", "category": "tops", "color": "white", "style_tags": ["basic", "minimal", "everyday"] },
+    { "name": "Black skinny jeans", "category": "bottoms", "color": "black", "style_tags": ["casual", "minimal", "everyday"] },
+    { "name": "White leather sneakers", "category": "shoes", "color": "white", "style_tags": ["minimal", "casual", "everyday"] },
+    { "name": "Beige trench coat", "category": "outerwear", "color": "beige", "style_tags": ["classic", "elevated", "minimal"] },
+    { "name": "Gold hoop earrings", "category": "accessories", "color": "gold", "style_tags": ["minimal", "everyday", "feminine"] },
+    { "name": "Grey wool beanie", "category": "accessories", "color": "grey", "style_tags": ["casual", "cozy", "winter"] }
+  ]
+}
